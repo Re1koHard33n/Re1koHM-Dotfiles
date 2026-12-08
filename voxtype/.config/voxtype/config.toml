@@ -1,0 +1,11 @@
+state_file = "auto"
+
+[hotkey]
+enabled = false
+
+[whisper]
+model = "large-v3-turbo"
+language = "ru"
+
+[output]
+mode = "clipboard"
