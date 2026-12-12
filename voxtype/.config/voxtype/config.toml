@@ -6,6 +6,14 @@ enabled = false
 [whisper]
 model = "large-v3-turbo"
 language = "ru"
+initial_prompt = "В проекте NixOS используются файлы flake.nix и flake.lock"
 
 [output]
 mode = "clipboard"
+
+[output.notification]
+on_recording_start = true
+on_recording_stop = true
+
+[osd]
+enabled = false
