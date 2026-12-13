@@ -9,7 +9,11 @@ language = "ru"
 initial_prompt = "В проекте NixOS используются файлы flake.nix и flake.lock"
 
 [output]
-mode = "clipboard"
+mode = "paste"
+driver_order = ["ydotool"]
+paste_keys = "ctrl+v"
+auto_submit = false
+restore_clipboard = true
 
 [output.notification]
 on_recording_start = true
