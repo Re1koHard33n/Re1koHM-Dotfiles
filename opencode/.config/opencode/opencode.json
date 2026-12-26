@@ -1,0 +1,30 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "routerai/openai/gpt-6.2-sol",
+  "agents": {
+    "title": {
+      "model": "routerai/openai/gpt-6-luna"
+    }
+  },
+  "providers": {
+    "routerai": {
+      "name": "RouterAI",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://routerai.ru/api/v1",
+        "apiKey": "{file:~/.config/opencode/routerai-api-key}"
+      },
+      "models": {
+        "openai/gpt-6.2-sol": {
+          "name": "OpenAI GPT-6.2 Sol (RouterAI)"
+        },
+        "openai/gpt-6-luna": {
+          "name": "OpenAI GPT-6 Luna (RouterAI)"
+        },
+        "anthropic/claude-opus-5.5": {
+          "name": "Claude Opus 5.5 (RouterAI)"
+        }
+      }
+    }
+  }
+}

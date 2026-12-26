@@ -10,6 +10,7 @@ let
     starship = ".config/starship.toml";
     zsh = ".zshrc";
     mozilla = ".config/mozilla";
+    opencode = ".config/opencode";
     voxtype = ".config/voxtype";
     cursor = ".icons";
     theme = ".themes/Nordic";
